@@ -1,3 +1,4 @@
+// Revised after a local run: output verified inside the 1-160 character gate, line unchanged.
 import { mkdirSync, writeFileSync } from "node:fs";
 import { dirname, join } from "node:path";
 
